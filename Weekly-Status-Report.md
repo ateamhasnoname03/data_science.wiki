@@ -18,8 +18,14 @@
 * Search for data on City of Chicago via different sources
 * write the output of data discovery phase
 * work with team in consolidating the data for the report.
-### Meghana Sanjay Extract information on variety of data sources for Chicago, prepare the report for identified datasets and check with teammates on final report.
+### Meghana Sanjay 
+* Extract information on variety of data sources for Chicago
+* prepare the report for identified datasets
+* Review with teammates on final report.
 ## Are there any blocks or impediments that keep you from doing your work?
-### Adarsh Hegde NIL
-### Joylyn Lewis NIL
-### Meghana Sanjay NIL
+### Adarsh Hegde 
+* NA
+### Joylyn Lewis
+* NA
+### Meghana Sanjay 
+* NA
