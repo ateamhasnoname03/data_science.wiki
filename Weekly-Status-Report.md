@@ -1,5 +1,25 @@
 # Week 1 : 02/09/2018
 
 ## What did you do this week?
+### Adarsh Hegde: 
+* Created the web site
+* Created GitHub Repository URL
+### Joylyn Lewis 
+* Added contents to the web site 
+* Added components - Data Discovery, Data Integration and Analysis to the GitHub Repo
+### Meghana Sanjay 
+* Search for data sources related to city of Chicago
 ## What do you plan on doing next week?
+### Adarsh Hegde 
+* Gather data for at least 4 data sources
+* prepare report for datasets
+* review team's final report
+### Joylyn Lewis 
+* Search for data on City of Chicago via different sources
+* write the output of data discovery phase
+* work with team in consolidating the data for the report.
+### Meghana Sanjay Extract information on variety of data sources for Chicago, prepare the report for identified datasets and check with teammates on final report.
 ## Are there any blocks or impediments that keep you from doing your work?
+### Adarsh Hegde NIL
+### Joylyn Lewis NIL
+### Meghana Sanjay NIL
