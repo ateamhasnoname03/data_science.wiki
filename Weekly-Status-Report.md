@@ -99,15 +99,14 @@ high level design in Report 2 </pre>
 			Joylyn Lewis
 		</td>
 		<td>
-		<pre>Gathered data from 3-4 sources	
-Identified data science problem that can be solved from these sources
-Related the discovered datasets with the datasets in "city of chicago"
- and "census.gov" datasets
-Contributed towards Report 1</pre>
+		<pre>Searched for datasets from 3-4 different sources	
+Analyzed how the datasets from the sources are relevant in data science 
+Found ways by which the discovered datasets are similar/relevant to the datasets in "city of chicago"
+ and "census.gov" 
+Documented gathered contents in Report 1</pre>
 		</td>
 		<td>
-		<pre>Discuss technical approach with team and contribute towards documentation of 
-high level design in Report 2 </pre>
+		<pre>Discuss technical design approach with team and start working on documentation for the second deliverable </pre>
 		</td>
 		<td>NA</td>
 	</tr>
@@ -116,15 +115,14 @@ high level design in Report 2 </pre>
 			Meghana Sanjay
 		</td>
 		<td>
-		<pre>Gathered data from 3-4 sources	
-Identified data science problem that can be solved from these sources
-Related the discovered datasets with the datasets in "city of chicago"
- and "census.gov" datasets
-Contributed towards Report 1</pre>	
+		<pre>Looked up for data from 3-4 sources	
+Identified how the datasets can be used in data science
+Found relation between the discovered datasets and the datasets in "city of chicago"
+ and "census.gov" portals
+Contributed towards Report 1 on the discovered datasets</pre>	
 		</td>
 		<td>
-		<pre>Discuss technical approach with team and contribute towards documentation of 
-high level design in Report 2 </pre>	
+		<pre>Discuss technical approach with team and work on documenting high level design in Report 2 </pre>	
 		</td>
 		<td>NA</td>
 	</tr>	
