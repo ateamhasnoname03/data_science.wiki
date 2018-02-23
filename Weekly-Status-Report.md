@@ -1,4 +1,5 @@
 <html><body>
+
 <table border="1">
 	<tr>
 		<th>
@@ -118,52 +119,6 @@ Identified data science problem that can be solved from these sources
 Related the discovered datasets with the datasets in "city of chicago"
  and "census.gov" datasets
 Contributed towards Report 1</pre>	
-		</td>
-		<td>
-		<pre>Discuss technical approach with team and contribute towards documentation of 
-high level design in Report 2 </pre>	
-		</td>
-		<td>NA</td>
-	</tr>	
-
-
-	<tr>
-		<td rowspan="4">
-			Week 3 : 02/23/2018
-		</td>
-	</tr>
-	<tr>
-		<td>
-			Adarsh Hegde
-		</td>
-		<td>
-		<pre>Followed a tutorial to use scrapy for web scraping. This will be used for data extraction.</pre>
-		</td>
-		<td>
-		<pre>Discuss technical approach with team and contribute towards documentation of 
-high level design in Report 2 </pre>
-		</td>
-		<td>NA</td>
-	</tr>
-	<tr>
-		<td>
-			Joylyn Lewis
-		</td>
-		<td>
-		<pre>Explored yelp datasets and querying yelp for data using different parameters.</pre>
-		</td>
-		<td>
-		<pre>Discuss technical approach with team and contribute towards documentation of 
-high level design in Report 2 </pre>
-		</td>
-		<td>NA</td>
-	</tr>
-	<tr>
-		<td>
-			Meghana Sanjay
-		</td>
-		<td>
-		<pre>Explored and learned scrapy python library.</pre>	
 		</td>
 		<td>
 		<pre>Discuss technical approach with team and contribute towards documentation of 
