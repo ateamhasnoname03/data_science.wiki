@@ -162,7 +162,7 @@ high level design in Report 2 </pre>
 			Meghana Sanjay
 		</td>
 		<td>
-		<pre>Explored and learned scrapy python library.</pre>	
+		<pre>Explored and experimented scrapy python library for data extraction.</pre>	
 		</td>
 		<td>
 		<pre>Discuss technical approach with team and contribute towards documentation of 
