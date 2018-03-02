@@ -170,4 +170,45 @@ high level design in Report 2 </pre>
 		</td>
 		<td>NA</td>
 	</tr>	
+	<tr>
+		<td rowspan="4">
+			Week 4 : 03/02/2018
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Adarsh Hegde
+		</td>
+		<td>
+		<pre>Worked on the integration and analytics part of the report.</pre>
+		</td>
+		<td>
+		<pre>Work on extraction of Yelp data </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Joylyn Lewis
+		</td>
+		<td>
+		<pre>Contributed towards the topics of data extraction, feasibility and evaluation of report 2 </pre>
+		</td>
+		<td>
+		<pre>Work on extraction of Yelp data </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Meghana Sanjay
+		</td>
+		<td>
+		<pre>Researched and worked on visualization and testing sections of the report.</pre>	
+		</td>
+		<td>
+		<pre>Work on extraction of Yelp data</pre>	
+		</td>
+		<td>NA</td>
+	</tr>	
 </table>
