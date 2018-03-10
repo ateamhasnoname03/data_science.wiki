@@ -210,5 +210,46 @@ high level design in Report 2 </pre>
 		<pre>Work on extraction of Yelp data</pre>	
 		</td>
 		<td>NA</td>
+	</tr>
+	<tr>
+		<td rowspan="5">
+			Week 4 : 03/09/2018
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Adarsh Hegde
+		</td>
+		<td>
+		<pre>Worked on setting up the Scrapy spider, extracting the datasets, integrating the code and testing the dataset extracts</pre>
+		</td>
+		<td>
+		<pre>Work on the manual reference datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Joylyn Lewis
+		</td>
+		<td>
+		<pre>Worked on extracting the datasets and writing to CSV files </pre>
+		</td>
+		<td>
+		<pre>Work on the manual reference datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Meghana Sanjay
+		</td>
+		<td>
+		<pre>Worked on extracting the datasets and testing the extraction program</pre>	
+		</td>
+		<td>
+		<pre>Work on the manual reference datasets </pre>	
+		</td>
+		<td>NA</td>
 	</tr>	
 </table>
