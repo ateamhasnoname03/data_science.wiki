@@ -212,7 +212,7 @@ high level design in Report 2 </pre>
 		<td>NA</td>
 	</tr>
 	<tr>
-		<td rowspan="5">
+		<td rowspan="4">
 			Week 5 : 03/09/2018
 		</td>
 	</tr>
@@ -251,5 +251,46 @@ high level design in Report 2 </pre>
 		<pre>Work on the manual reference datasets </pre>	
 		</td>
 		<td>NA</td>
-	</tr>	
+	</tr>
+	<tr>
+		<td rowspan="4">
+			Week 6 : 03/16/2018
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Adarsh Hegde
+		</td>
+		<td>
+		<pre>Started working on the manual reference datasets and started exploring Plotly library to be used for data visualization</pre>
+		</td>
+		<td>
+		<pre>Complete the manual reference datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Joylyn Lewis
+		</td>
+		<td>
+		<pre>Started the task of finding the reference alignment datasets and looking into machine learning algorithms</pre>
+		</td>
+		<td>
+		<pre>Finish the task of identifying reference alignment datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Meghana Sanjay
+		</td>
+		<td>
+		<pre>Started working on manual reference datasets task and exploring python libraries for machine learning</pre>	
+		</td>
+		<td>
+		<pre>Finish the manual reference datasets task</pre>	
+		</td>
+		<td>NA</td>
+	</tr>		
 </table>
