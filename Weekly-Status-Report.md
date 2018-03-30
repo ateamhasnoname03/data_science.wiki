@@ -292,5 +292,87 @@ high level design in Report 2 </pre>
 		<pre>Finish the manual reference datasets task</pre>	
 		</td>
 		<td>NA</td>
-	</tr>		
+	</tr>	
+	<tr>
+		<td rowspan="4">
+			Week 7 : 03/23/2018
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Adarsh Hegde
+		</td>
+		<td>
+		<pre>Studied about sentiment analysis and supervised learning techniques</pre>
+		</td>
+		<td>
+		<pre>Complete the manual reference datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Joylyn Lewis
+		</td>
+		<td>
+		<pre>Explored different Machine Learning algorithms</pre>
+		</td>
+		<td>
+		<pre>Finish the task of identifying reference alignment datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Meghana Sanjay
+		</td>
+		<td>
+		<pre>Worked on learning different machine learning algorithms for performing regression & classification such as decision trees and random forest  </pre>	
+		</td>
+		<td>
+		<pre>Finish the manual reference datasets task</pre>	
+		</td>
+		<td>NA</td>
+	</tr>	
+	<tr>
+		<td rowspan="4">
+			Week 8 : 03/30/2018
+		</td>
+	</tr>
+	<tr>
+		<td>
+			Adarsh Hegde
+		</td>
+		<td>
+		<pre>Studied about sentiment analysis and supervised learning techniques</pre>
+		</td>
+		<td>
+		<pre>Complete the manual reference datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Joylyn Lewis
+		</td>
+		<td>
+		<pre>Explored different Machine Learning algorithms</pre>
+		</td>
+		<td>
+		<pre>Finish the task of identifying reference alignment datasets </pre>
+		</td>
+		<td>NA</td>
+	</tr>
+	<tr>
+		<td>
+			Meghana Sanjay
+		</td>
+		<td>
+		<pre>Worked on crime data for all restaurants for manual reference alignment</pre>	
+		</td>
+		<td>
+		<pre>Finish the manual reference datasets task</pre>	
+		</td>
+		<td>NA</td>
+	</tr>			
 </table>
