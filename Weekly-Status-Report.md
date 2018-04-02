@@ -356,10 +356,11 @@ high level design in Report 2 </pre>
 			Joylyn Lewis
 		</td>
 		<td>
-		<pre>Explored different Machine Learning algorithms</pre>
+		<pre>Worked on Yelp dataset for 20 restaurants,
+Business Licenses and Census datasets for 45 restaurants and readme file</pre>
 		</td>
 		<td>
-		<pre>Finish the task of identifying reference alignment datasets </pre>
+		<pre>Continue working on data integration and analytics tasks </pre>
 		</td>
 		<td>NA</td>
 	</tr>
